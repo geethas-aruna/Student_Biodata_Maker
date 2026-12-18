@@ -1,0 +1,47 @@
+
+body {
+    background-color: #fce4ec;
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 450px;
+    margin: 120px auto;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #d63384;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+}
+
+.btn {
+    background: #d63384;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .container {
+        width: 90%;
+        margin: 20px auto;
+        box-shadow: none;
+    }
+
+    button {
+        display: none;
+    }
+}
